@@ -1,0 +1,11 @@
+[2025-11-07 11:34:58] ERROR: Source not found
+[2025-11-07 11:36:19] ERROR: Source not found
+[2025-11-07 11:36:49] ERROR: Source not found
+[2025-11-07 11:38:48] ERROR: Source not found
+[2025-11-07 11:41:46] INFO: Starting backup of /mnt/c/Users/lenovo/Documents
+[2025-11-07 11:41:46] SUCCESS: Backup created: backup-2025-11-07-1141.tar.gz
+[2025-11-07 11:41:46] INFO: Checksum created: backup-2025-11-07-1141.tar.gz.md5
+[2025-11-07 11:41:46] INFO: Archive integrity OK
+[2025-11-07 11:41:46] INFO: Applying retention policy
+[2025-11-07 11:41:46] INFO: Keeping backup-2025-11-07-1141.tar.gz
+[2025-11-07 11:41:46] SUCCESS: Backup job completed for /mnt/c/Users/lenovo/Documents
