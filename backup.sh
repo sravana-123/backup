@@ -1,6 +1,5 @@
 #!/bin/bash
 
-# Author: Petnikoti Sai Nikhil
 # Backup Automation System – Full Feature Version
 # Includes: Dry-run, retention (daily/weekly/monthly), restore, list, exclusions, logging, checksum, lockfile, email simulation
 
